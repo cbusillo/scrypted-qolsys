@@ -5,7 +5,7 @@
     "agentNotes": "AGENTS.md",
     "overview": "README.md",
     "changelog": "CHANGELOG.md",
-    "security": "SECURITY.md",
+    "security": "README.md",
     "contributing": "CONTRIBUTING.md"
   },
   "qualityGate": {

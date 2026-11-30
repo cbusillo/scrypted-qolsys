@@ -82,6 +82,32 @@ for focused local tests and the complete CI requirement. Automated tests use
 made-up media and never talk to a real panel. CI tests both the minimum and
 newest allowed direct dependencies.
 
+## Security reporting
+
+Use the repository's [security policy](https://github.com/cbusillo/scrypted-qolsys/security/policy) to report a vulnerability.
+
+Include the panel model and firmware. Omit pairing keys, certificates, panel
+addresses, photos, and video.
+
+### Supported versions
+
+Only the latest release on npm is supported. Fixes ship in a new release built
+from `main`.
+
+### Scope
+
+Relevant reports include:
+
+- the plugin exposing panel pairing keys, photos or video to anyone other than
+  the Scrypted user;
+- the plugin changing panel state beyond the camera fields it manages;
+- unsafe handling of data the panel sends back; and
+- dependency or GitHub Actions supply-chain problems.
+
+Problems in the panel's own firmware or in Alarm.com should go to Qolsys or
+Alarm.com. Problems in the panel protocol library belong in
+[qolsys-controller](https://github.com/EHylands/QolsysController/issues).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
