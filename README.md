@@ -86,8 +86,8 @@ newest allowed direct dependencies.
 
 Use the repository's [security policy](https://github.com/cbusillo/scrypted-qolsys/security/policy) to report a vulnerability.
 
-Include the panel model and firmware. Omit certificates, panel addresses,
-photos, and video.
+Include the panel model and firmware. Omit pairing keys, certificates, panel
+addresses, photos, and video.
 
 ### Supported versions
 
