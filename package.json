@@ -47,6 +47,7 @@
   },
   "overrides": {
     "adm-zip": "^0.6.1",
-    "serialize-javascript": "^7.0.5"
+    "glob": "^14.0.6",
+    "serialize-javascript": "^7.1.3"
   }
 }
